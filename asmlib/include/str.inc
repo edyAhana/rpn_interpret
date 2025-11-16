@@ -1,0 +1,7 @@
+extrn string_length
+extrn print_char
+extrn print_line
+extrn print_number
+extrn string_to_number
+extrn number_to_string
+extrn print_string
